@@ -48,7 +48,7 @@
      "band": "Practitioner (L20)",
      "learning": "https://github.com/ai-workforce-curriculum/ai-assisted-software-engineer-learning",
      "solutions": "https://github.com/ai-workforce-curriculum/ai-assisted-software-engineer-solutions",
-     "modules": 1
+     "modules": 8
     },
     {
      "id": "ai-augmented-analyst",
@@ -61,6 +61,26 @@
      "modules": 1
     },
     {
+     "id": "ai-workflow-specialist",
+     "title": "AI Workflow Specialist",
+     "level": 25,
+     "focus": "Finding workflows that are worth automating, Building in no-code and low-code AI platforms, Prompts inside workflows, Running the automation like a pr",
+     "band": "Practitioner (L20)",
+     "learning": "https://github.com/ai-workforce-curriculum/ai-workflow-specialist-learning",
+     "solutions": "https://github.com/ai-workforce-curriculum/ai-workflow-specialist-solutions",
+     "modules": 0
+    },
+    {
+     "id": "ai-augmented-consultant",
+     "title": "AI-Augmented Consultant",
+     "level": 30,
+     "focus": "AI use-case discovery with clients, Consulting production with AI co-pilots, Advising clients on AI adoption, Delivering engagements and growing the p",
+     "band": "Product & Delivery (L30)",
+     "learning": "https://github.com/ai-workforce-curriculum/ai-augmented-consultant-learning",
+     "solutions": "https://github.com/ai-workforce-curriculum/ai-augmented-consultant-solutions",
+     "modules": 0
+    },
+    {
      "id": "ai-augmented-product-manager",
      "title": "AI-Augmented Product Manager",
      "level": 30,
@@ -69,6 +89,16 @@
      "learning": "https://github.com/ai-workforce-curriculum/ai-augmented-product-manager-learning",
      "solutions": "https://github.com/ai-workforce-curriculum/ai-augmented-product-manager-solutions",
      "modules": 1
+    },
+    {
+     "id": "prompt-engineer",
+     "title": "Prompt Engineer",
+     "level": 30,
+     "focus": "Prompts as product surfaces, Evaluation and regression discipline for prompt work, Designing agent and multi-step behavior, Partnering with domain SME",
+     "band": "Product & Delivery (L30)",
+     "learning": "https://github.com/ai-workforce-curriculum/prompt-engineer-learning",
+     "solutions": "https://github.com/ai-workforce-curriculum/prompt-engineer-solutions",
+     "modules": 0
     },
     {
      "id": "ai-augmented-team-manager",
@@ -138,7 +168,7 @@
    },
    "overview": "This org covers **turning it into a company** — the operating knowledge technical founders need: how startups work as a system, customer discovery and product-market fit, go-to-market, finance and fundraising, operations and governance, and the endgame. Each curriculum is one self-contained repository, and you learn by building real **founder artifacts**, not reading case studies.",
    "start": "startup-foundations",
-   "single_repo": true,
+   "single_repo": false,
    "roles": [
     {
      "id": "startup-foundations",
@@ -169,6 +199,16 @@
      "learning": "https://github.com/ai-startup-curriculum/cto-curriculum",
      "solutions": null,
      "modules": 8
+    },
+    {
+     "id": "founding-designer",
+     "title": "Founding Designer",
+     "level": 30,
+     "focus": "The founding designer role at an AI startup, Designing AI product experiences, Design system and brand from zero, Prototyping and shipping at founding",
+     "band": "",
+     "learning": "https://github.com/ai-startup-curriculum/founding-designer-learning",
+     "solutions": "https://github.com/ai-startup-curriculum/founding-designer-solutions",
+     "modules": 0
     },
     {
      "id": "startup-product-gtm",
@@ -283,6 +323,16 @@
      "learning": "https://github.com/ai-governance-curriculum/ai-risk-engineer-learning",
      "solutions": "https://github.com/ai-governance-curriculum/ai-risk-engineer-solutions",
      "modules": 12
+    },
+    {
+     "id": "ai-agent-governance-engineer",
+     "title": "AI Agent Governance Engineer",
+     "level": 30,
+     "focus": "Agent Identity and Delegated Authorization Foundations, MCP Server Governance and Tool-Permission Control Planes, Human-in-the-Loop Approval and Chang",
+     "band": "Assurance, Privacy, Security & Safety (L30–L45)",
+     "learning": "https://github.com/ai-governance-curriculum/ai-agent-governance-engineer-learning",
+     "solutions": "https://github.com/ai-governance-curriculum/ai-agent-governance-engineer-solutions",
+     "modules": 0
     },
     {
      "id": "ai-privacy-engineer",
@@ -448,6 +498,16 @@
      "learning": "https://github.com/ai-engineering-curriculum/applied-ai-engineer-learning",
      "solutions": "https://github.com/ai-engineering-curriculum/applied-ai-engineer-solutions",
      "modules": 12
+    },
+    {
+     "id": "context-engineer",
+     "title": "Context Engineer",
+     "level": 30,
+     "focus": "Context Envelope Design & Token Budgets, Agent Memory Systems, Tool Surface & Delegation Design, Context Governance & Data Contracts, Context Evaluati",
+     "band": "Engineer (L30)",
+     "learning": "https://github.com/ai-engineering-curriculum/context-engineer-learning",
+     "solutions": "https://github.com/ai-engineering-curriculum/context-engineer-solutions",
+     "modules": 0
     },
     {
      "id": "rag-engineer",
@@ -633,6 +693,36 @@
      "modules": 10
     },
     {
+     "id": "computer-vision-engineer",
+     "title": "Computer Vision Engineer",
+     "level": 40,
+     "focus": "Multi-view geometry and calibration, Detection, segmentation, and tracking, SLAM, SfM, and 3D reconstruction, Sensor fusion and non-RGB modalities, Ed",
+     "band": "Staff & Principal (L40+)",
+     "learning": "https://github.com/ml-engineering-curriculum/computer-vision-engineer-learning",
+     "solutions": "https://github.com/ml-engineering-curriculum/computer-vision-engineer-solutions",
+     "modules": 0
+    },
+    {
+     "id": "recommendation-systems-engineer",
+     "title": "Recommendation Systems Engineer",
+     "level": 40,
+     "focus": "Recommender architectures, Multi-stage ranking at scale, Engagement modeling and calibration, A/B testing and off-policy evaluation, Ads auctions and ",
+     "band": "Staff & Principal (L40+)",
+     "learning": "https://github.com/ml-engineering-curriculum/recommendation-systems-engineer-learning",
+     "solutions": "https://github.com/ml-engineering-curriculum/recommendation-systems-engineer-solutions",
+     "modules": 0
+    },
+    {
+     "id": "robotics-ml-engineer",
+     "title": "Robotics ML Engineer",
+     "level": 40,
+     "focus": "Robot learning foundations, Simulators, sim-to-real, and digital twins, Diffusion policies and imitation learning, Reinforcement learning for whole-bo",
+     "band": "Staff & Principal (L40+)",
+     "learning": "https://github.com/ml-engineering-curriculum/robotics-ml-engineer-learning",
+     "solutions": "https://github.com/ml-engineering-curriculum/robotics-ml-engineer-solutions",
+     "modules": 0
+    },
+    {
      "id": "staff-ml-engineer",
      "title": "Staff Machine Learning Engineer",
      "level": 40,
@@ -766,6 +856,16 @@
      "learning": "https://github.com/ai-infra-curriculum/ai-infra-performance-learning",
      "solutions": "https://github.com/ai-infra-curriculum/ai-infra-performance-solutions",
      "modules": 8
+    },
+    {
+     "id": "ai-network-engineer",
+     "title": "AI Network Engineer",
+     "level": 35,
+     "focus": "RDMA Fundamentals for AI Workloads, InfiniBand Fabric Design and Operation, Collective Communication Tuning (NCCL/RCCL), AI Datacenter Network Archite",
+     "band": "Intermediate Level (2-4 years)",
+     "learning": "https://github.com/ai-infra-curriculum/ai-infra-ai-network-engineer-learning",
+     "solutions": "https://github.com/ai-infra-curriculum/ai-infra-ai-network-engineer-solutions",
+     "modules": 0
     },
     {
      "id": "sre",
