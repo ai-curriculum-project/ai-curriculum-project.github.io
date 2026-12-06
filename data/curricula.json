@@ -68,7 +68,7 @@
      "band": "Practitioner (L20)",
      "learning": "https://github.com/ai-workforce-curriculum/ai-workflow-specialist-learning",
      "solutions": "https://github.com/ai-workforce-curriculum/ai-workflow-specialist-solutions",
-     "modules": 0
+     "modules": 12
     },
     {
      "id": "ai-augmented-consultant",
@@ -78,7 +78,7 @@
      "band": "Product & Delivery (L30)",
      "learning": "https://github.com/ai-workforce-curriculum/ai-augmented-consultant-learning",
      "solutions": "https://github.com/ai-workforce-curriculum/ai-augmented-consultant-solutions",
-     "modules": 0
+     "modules": 12
     },
     {
      "id": "ai-augmented-product-manager",
@@ -88,7 +88,7 @@
      "band": "Product & Delivery (L30)",
      "learning": "https://github.com/ai-workforce-curriculum/ai-augmented-product-manager-learning",
      "solutions": "https://github.com/ai-workforce-curriculum/ai-augmented-product-manager-solutions",
-     "modules": 1
+     "modules": 11
     },
     {
      "id": "prompt-engineer",
@@ -98,7 +98,7 @@
      "band": "Product & Delivery (L30)",
      "learning": "https://github.com/ai-workforce-curriculum/prompt-engineer-learning",
      "solutions": "https://github.com/ai-workforce-curriculum/prompt-engineer-solutions",
-     "modules": 0
+     "modules": 12
     },
     {
      "id": "ai-augmented-team-manager",
@@ -208,7 +208,7 @@
      "band": "",
      "learning": "https://github.com/ai-startup-curriculum/founding-designer-learning",
      "solutions": "https://github.com/ai-startup-curriculum/founding-designer-solutions",
-     "modules": 0
+     "modules": 12
     },
     {
      "id": "startup-product-gtm",
@@ -332,7 +332,7 @@
      "band": "Assurance, Privacy, Security & Safety (L30–L45)",
      "learning": "https://github.com/ai-governance-curriculum/ai-agent-governance-engineer-learning",
      "solutions": "https://github.com/ai-governance-curriculum/ai-agent-governance-engineer-solutions",
-     "modules": 0
+     "modules": 12
     },
     {
      "id": "ai-privacy-engineer",
@@ -507,7 +507,7 @@
      "band": "Engineer (L30)",
      "learning": "https://github.com/ai-engineering-curriculum/context-engineer-learning",
      "solutions": "https://github.com/ai-engineering-curriculum/context-engineer-solutions",
-     "modules": 0
+     "modules": 12
     },
     {
      "id": "rag-engineer",
@@ -700,7 +700,7 @@
      "band": "Staff & Principal (L40+)",
      "learning": "https://github.com/ml-engineering-curriculum/computer-vision-engineer-learning",
      "solutions": "https://github.com/ml-engineering-curriculum/computer-vision-engineer-solutions",
-     "modules": 0
+     "modules": 12
     },
     {
      "id": "recommendation-systems-engineer",
@@ -710,7 +710,7 @@
      "band": "Staff & Principal (L40+)",
      "learning": "https://github.com/ml-engineering-curriculum/recommendation-systems-engineer-learning",
      "solutions": "https://github.com/ml-engineering-curriculum/recommendation-systems-engineer-solutions",
-     "modules": 0
+     "modules": 13
     },
     {
      "id": "robotics-ml-engineer",
@@ -720,7 +720,7 @@
      "band": "Staff & Principal (L40+)",
      "learning": "https://github.com/ml-engineering-curriculum/robotics-ml-engineer-learning",
      "solutions": "https://github.com/ml-engineering-curriculum/robotics-ml-engineer-solutions",
-     "modules": 0
+     "modules": 12
     },
     {
      "id": "staff-ml-engineer",
@@ -865,7 +865,7 @@
      "band": "Intermediate Level (2-4 years)",
      "learning": "https://github.com/ai-infra-curriculum/ai-infra-ai-network-engineer-learning",
      "solutions": "https://github.com/ai-infra-curriculum/ai-infra-ai-network-engineer-solutions",
-     "modules": 0
+     "modules": 13
     },
     {
      "id": "sre",
